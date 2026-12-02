@@ -1,0 +1,8 @@
+# 公开仓库只跟踪核心源码和 Shader；构建、依赖与资源不进入 Git。
+/*
+!/.gitignore
+
+!/src/
+!/src/**
+!/shaders/
+!/shaders/**
